@@ -7,24 +7,24 @@
 class Agentry < Formula
   desc "Dependency manager for AI coding agents"
   homepage "https://github.com/OpenTechIL/agentry"
-  version "0.3.7"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/OpenTechIL/agentry/releases/download/v#{version}/agentry-#{version}-macos-arm64.tar.gz"
-      sha256 "92b3e6a3e96ccf72d71777d63163780682904812853dc2990fdc96618aba9c21"
+      sha256 "539e81bd339ae585d6d56a1e9eed6483cbd1f793d997f8695fb496e389c83b1b"
     end
     on_intel do
       url "https://github.com/OpenTechIL/agentry/releases/download/v#{version}/agentry-#{version}-macos-x86_64.tar.gz"
-      sha256 "b1acb6d3b6b50f4ff0336df6596e86b4d9f146770f7b71bdc08fb0ea4b31adab"
+      sha256 "ba96ee4e6fc6c69a41ed2fb43dd30b7e8ae14aec54114ee110f1cdc30aa37474"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/OpenTechIL/agentry/releases/download/v#{version}/agentry-#{version}-linux-x86_64.tar.gz"
-      sha256 "e2c7314d0d4bc5359421684aeddfee38183e5acd3fb600f99f3328f4fa841462"
+      sha256 "6d2774c91b6eadf8c2d9d40fdba6a1d7a5888f46ffa86489f21b28fa134382b9"
     end
     # linux-arm64 has no prebuilt binary yet (see install.sh); use `uv tool install`.
   end
